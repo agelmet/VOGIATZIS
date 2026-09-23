@@ -361,6 +361,7 @@ body.menu-open #mobileMenu a:nth-child(5){transition-delay:.43s}
 .rev-dot.active{background:var(--ice);width:30px;border-radius:5px; box-shadow:0 0 10px rgba(176,237,255,.5);}
 .rev-more{font-family:var(--ff-mono);font-size:.75rem;letter-spacing:.1em;color:var(--ice);display:inline-flex;align-items:center;gap:.6rem;margin-top:2rem; transition:transform .3s ease;}
 .rev-more:hover{transform:translateX(5px); color:#fff;}
+.rev-links{display:flex;flex-wrap:wrap;gap:.4rem 2.2rem}
 
 /* ============ FAQ ============ */
 .faq-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(3rem,5vw,5rem);align-items:start}
@@ -409,6 +410,15 @@ body.menu-open #mobileMenu a:nth-child(5){transition-delay:.43s}
 .loc-row a:hover{color:var(--ice)}
 .map-embed{margin-top:clamp(3rem,5vw,4.5rem);border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.1);filter:grayscale(0.2) contrast(1.1); box-shadow:0 20px 50px rgba(0,0,0,0.4);}
 .map-embed iframe{display:block;width:100%;height:380px;border:0}
+.map-tabs{display:flex;background:var(--slate-deep);border-bottom:1px solid rgba(255,255,255,.1)}
+.map-tab{flex:1;padding:1rem 1.2rem;font-family:var(--ff-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);background:none;border:0;border-bottom:2px solid transparent;cursor:pointer;transition:color .3s,border-color .3s,background .3s}
+.map-tab.on{color:var(--ice);border-bottom-color:var(--ice);background:rgba(176,237,255,.05)}
+@media(hover:hover){.map-tab:hover{color:#fff}}
+@media(max-width:600px){.map-tab .mt-a{display:none}}
+.map-frames{position:relative;height:380px}
+.map-frames .map-f{position:absolute;inset:0;height:100%;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s .45s}
+.map-frames .map-f.on{opacity:1;visibility:visible;transition:opacity .45s ease}
+.loc{cursor:pointer}.loc.on{border-color:rgba(176,237,255,.35)}
 .contact-direct{margin-top:2.2rem;display:flex;flex-direction:column;gap:1rem}
 .contact-direct a{display:inline-flex;align-items:center;gap:1rem;font-size:1.1rem;transition:color .3s; color:rgba(255,255,255,.9);}
 .contact-direct a:hover{color:var(--ice); transform:translateX(4px);}
@@ -641,7 +651,7 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
   <div class="intro-head reveal">
     <span class="eyebrow">Οι Οδοντίατροι</span>
     <h2>Δύο οδοντίατροι, δύο εξειδικεύσεις. Ένα <em>κοινό όραμα</em> για το δικό σας χαμόγελο.</h2>
-    <p>Στα οδοντιατρεία Βογιατζή, η σύγχρονη προσθετική και η αισθητική ορθοδοντική συνυπάρχουν αρμονικά. Κάθε περιστατικό προσεγγίζεται με απόλυτη επιστημονική ακρίβεια, ψηφιακό σχεδιασμό και, πάνω απ' όλα, γνήσιο ανθρώπινο ενδιαφέρον.</p>
+    <p>Στα οδοντιατρεία μας, η σύγχρονη προσθετική και η αισθητική ορθοδοντική συνυπάρχουν αρμονικά. Κάθε περιστατικό προσεγγίζεται με απόλυτη επιστημονική ακρίβεια, ψηφιακό σχεδιασμό και, πάνω απ' όλα, γνήσιο ανθρώπινο ενδιαφέρον.</p>
   </div>
 
   <div class="docs">
@@ -656,7 +666,7 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
         <p>Χειρουργός Οδοντίατρος, απόφοιτος της Οδοντιατρικής Σχολής του ΕΚΠΑ, με μετεκπαίδευση στην Εμφυτευματολογία (New York University). Διαθέτει πλήρως ψηφιοποιημένο ιατρείο, εξοπλισμένο με τον κορυφαίο σαρωτή iTero Element 5D, παρέχοντας ολοκληρωμένες υπηρεσίες αισθητικής αποκατάστασης και εμφυτευματολογίας με απόλυτη ακρίβεια και ασφάλεια.</p>
         <ul class="doc-creds">
           <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Πλήρης ψηφιακή ροή — iTero Element 5D</li>
-          <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Μετεκπαίδευση Εμφυτευματολογίας (NYU)</li>
+          <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Μετεκπαίδευση Εμφυτευματολογίας (Μέριμνα-NYU)</li>
           <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Αισθητική & Λειτουργική Αποκατάσταση</li>
         </ul>
       </div>
@@ -670,7 +680,7 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
       <div class="doc-body">
         <h3>Φώτης Βογιατζής</h3>
         <div class="doc-role">MSc · Ορθοδοντικός</div>
-        <p>Ειδικός Ορθοδοντικός, κάτοχος μεταπτυχιακού τίτλου (MSc) από το Πανεπιστήμιο του Tel Aviv, όπου τιμήθηκε με το βραβείο του καλύτερου φοιτητή της τάξης του. Εξειδικεύεται στις πλέον σύγχρονες τεχνικές της αόρατης ορθοδοντικής με αόρατους νάρθηκες (Invisalign) και της γλωσσικής τεχνικής (Incognito), προσφέροντας άριστα αισθητικά αποτελέσματα σε παιδιά και ενήλικες.</p>
+        <p>Ειδικός Ορθοδοντικός, κάτοχος μεταπτυχιακού τίτλου (MSc) από το Πανεπιστήμιο του Tel Aviv, όπου τιμήθηκε με το βραβείο του καλύτερου φοιτητή της τάξης του. Εξειδικεύεται στις πλέον σύγχρονες τεχνικές της αόρατης ορθοδοντικής με αόρατους νάρθηκες (Invisalign) και της γλωσσικής τεχνικής (Incognito), προσφέροντας άριστα αισθητικά και λειτουργικά αποτελέσματα σε παιδιά και ενήλικες.</p>
         <ul class="doc-creds">
           <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>MSc Ορθοδοντικής — Tel Aviv University</li>
           <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Πιστοποίηση Invisalign</li>
@@ -680,7 +690,6 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
     </article>
   </div>
 
-  <p class="pullquote reveal">«Ένα όμορφο χαμόγελο είναι η ελευθερία να γελάτε <span>χωρίς δεύτερη σκέψη</span>.»</p>
 </section>
 
 <section class="services" id="services">
@@ -688,7 +697,7 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
     <div class="services-head">
       <div class="reveal">
         <span class="eyebrow">Υπηρεσίες</span>
-        <h2>Ολοκληρωμένη φροντίδα, από την <em>πρόληψη</em> έως την τέλεια αποκατάσταση.</h2>
+        <h2>Ολοκληρωμένη φροντίδα, από την <em>πρόληψη</em> έως την τελική αποκατάσταση.</h2>
       </div>
     </div>
 
@@ -809,7 +818,7 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
     <div class="proc-step reveal d1"><div class="proc-no">STEP 01</div><h3>Πρώτη Αξιολόγηση</h3><p>Πραγματοποιούμε έναν σχολαστικό κλινικό έλεγχο, συζητάμε διεξοδικά τις ανάγκες σας και επιλύουμε κάθε απορία.</p></div>
     <div class="proc-step reveal d2"><div class="proc-no">STEP 02</div><h3>Ψηφιακή Αποτύπωση</h3><p>Μέσω του iTero 5D, αποτυπώνουμε το στόμα σας σε ελάχιστα λεπτά — με απόλυτη ακρίβεια και χωρίς καμία δυσφορία.</p></div>
     <div class="proc-step reveal d3"><div class="proc-no">STEP 03</div><h3>3D Σχεδιασμός</h3><p>Οπτικοποιούμε το τελικό αποτέλεσμα στην οθόνη. Κάθε λεπτομέρεια σχεδιάζεται πριν ξεκινήσει η παρέμβαση.</p></div>
-    <div class="proc-step reveal d4"><div class="proc-no">STEP 04</div><h3>Υλοποίηση & Φροντίδα</h3><p>Εφαρμόζουμε το πλάνο θεραπείας με μικροσκοπική ακρίβεια και παραμένουμε δίπλα σας στο στάδιο της συγκράτησης.</p></div>
+    <div class="proc-step reveal d4"><div class="proc-no">STEP 04</div><h3>Υλοποίηση & Φροντίδα</h3><p>Εφαρμόζουμε το πλάνο θεραπείας με μικροσκοπική ακρίβεια και παραμένουμε δίπλα σας για τη διατήρηση του αποτελέσματος.</p></div>
   </div>
 </section>
 
@@ -859,7 +868,7 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
     <article class="val-card reveal d2">
       <svg class="val-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="24" cy="16" r="8"/><path d="M10 40c0-8 6-12 14-12s14 4 14 12"/></svg>
       <h3>Αισθητική Υπεροχή</h3>
-      <p>Η αυτοπεποίθησή σας παραμένει αδιαπραγμάτευτη. Οι αόρατες λύσεις μας δημιουργήθηκαν για επαγγελματίες με απαιτητική καθημερινότητα, χωρίς τον δισταγμό του συμβατικού χαμόγελου.</p>
+      <p>Η αυτοπεποίθησή σας παραμένει αδιαπραγμάτευτη. Οι αόρατες λύσεις μας δημιουργούνται για επαγγελματίες με απαιτητική καθημερινότητα.</p>
     </article>
     <article class="val-card reveal d3">
       <svg class="val-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M24 42s-14-8-14-19a9 9 0 0 1 18-2 9 9 0 0 1 18 2c0 11-14 19-14 19Z"/></svg>
@@ -987,8 +996,18 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
         </div></div>
         <div class="rev-card"><div class="rev-inner">
           <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
+          <p class="rev-q">«Κατατοπιστικότατος ο γιατρός, άνετος και φιλικος. Μου ενέπνευσε εμπιστοσύνη και επαγγελματισμό από το πρώτο ραντεβού. Ο χώρος του ιδιαίτερα καθαρός, προσεγμένος και εξοπλισμένος. Το πρώτο ραντεβού αφορούσε ορθοδοντική αξιολόγηση εφήβου και σίγουρα θα τον επιλέξω για τις απαιτούμενες ορθοδοντικες παρεμβάσεις.»</p>
+          <div class="rev-name">ΙΚΑΡΟΣ</div><div class="rev-date">21 Μαρτίου 2026</div>
+        </div></div>
+        <div class="rev-card"><div class="rev-inner">
+          <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
           <p class="rev-q">«10 στα 10. Πήγα για έναν καθαρισμό και ο οδοντίατρος μου έκανε ένα μίνι σεμινάριο για τη στοματική υγιεινή. Πολύ επεξηγηματικός, χωρίς άγχος. Προτείνεται ανεπιφύλακτα.»</p>
           <div class="rev-name">Διονύσης</div><div class="rev-date">21 Μαΐου 2026</div>
+        </div></div>
+        <div class="rev-card"><div class="rev-inner">
+          <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
+          <p class="rev-q">«Εξαιρετικός ορθοδοντικός! Πάντα πρόθυμος να εξηγήσει κάθε στάδιο της διαδικασίας με υπομονή, άψογη οργάνωση και πραγματικό ενδιαφέρον για τον ασθενή. Η τεχνογνωσία του φαίνεται σε κάθε επίσκεψη και με έκανε να νιώθω ότι βρίσκομαι σε πολύ καλά χέρια. Είμαι πολύ ικανοποιημένη με το αποτέλεσμα της θεραπείας μου. Τον προτείνω χωρίς δεύτερη σκέψη!»</p>
+          <div class="rev-name">Fay</div><div class="rev-date">20 Νοεμβρίου 2025</div>
         </div></div>
         <div class="rev-card"><div class="rev-inner">
           <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
@@ -997,8 +1016,18 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
         </div></div>
         <div class="rev-card"><div class="rev-inner">
           <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
+          <p class="rev-q">«Με την πρώτη επαφή ένιωσα εμπιστοσύνη και ασφάλεια. Ο κ. Βογιατζής ερεύνησε την περίπτωσή μου σε βάθος και μου παρουσίασε όλες τις επιλογές χωρίς καν να έχω δεσμευτεί πως θα συνεργαστούμε. Με όλες τις σύγχρονες μεθόδους και εργαλεία στην διάθεση του, ευγενικός, ειλικρινής, συνεπής, καταρτισμένος και πάντα διαθέσιμος. Και φυσικά, το αποτέλεσμα είναι υπέροχο!»</p>
+          <div class="rev-name">Σεμίνα</div><div class="rev-date">31 Οκτωβρίου 2025</div>
+        </div></div>
+        <div class="rev-card"><div class="rev-inner">
+          <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
           <p class="rev-q">«Είναι εξαιρετικός. Έδειξε μεγάλο ενδιαφέρον, συζητήσαμε όλα τα ενδεχόμενα για την περίπτωσή μου — με τεράστια εμπειρία και πολύ καλή διάθεση.»</p>
           <div class="rev-name">Αλίκη</div><div class="rev-date">06 Αυγούστου 2025</div>
+        </div></div>
+        <div class="rev-card"><div class="rev-inner">
+          <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
+          <p class="rev-q">«Εξαιρετική επιλογή ορθοδοντικού! Ιδιαίτερα προσεκτικός στη δουλειά του! Λαμβάνει υπόψιν όλες τις παραμέτρους με στόχο το καλύτερο δυνατόν αποτέλεσμα! Πρόθυμος και ικανός να σου λύσει κάθε απορία!»</p>
+          <div class="rev-name">Margarita</div><div class="rev-date">29 Οκτωβρίου 2025</div>
         </div></div>
         <div class="rev-card"><div class="rev-inner">
           <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
@@ -1007,8 +1036,18 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
         </div></div>
         <div class="rev-card"><div class="rev-inner">
           <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
+          <p class="rev-q">«Νιώθω πραγματικά τυχερή που απευθύνθηκα στον κ.Βογιατζή! Από την πρώτη στιγμή υπήρξε επεξηγηματικός και υποστηρικτικός. Ήταν πάντα πρόθυμος να απαντήσει σε κάθε απορία μου. Η ευγένεια και η ανθρώπινη προσέγγισή του με έκαναν να αισθάνομαι ασφαλής και σίγουρη σε όλη τη διάρκεια της θεραπείας. Πρόκειται για έναν εξαιρετικό επαγγελματία που εμπνέει εμπιστοσύνη. Τον συνιστώ ανεπιφύλακτα σε όποιον αναζητά πραγματική φροντίδα και υψηλή επιστημονική κατάρτιση.»</p>
+          <div class="rev-name">Ελισάβετ</div><div class="rev-date">04 Οκτωβρίου 2025</div>
+        </div></div>
+        <div class="rev-card"><div class="rev-inner">
+          <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
           <p class="rev-q">«The service was very patient and meticulous, the problem was solved very well, and the fees were reasonable. I highly recommend this dentist.»</p>
           <div class="rev-name">Echo</div><div class="rev-date">09 Νοεμβρίου 2025</div>
+        </div></div>
+        <div class="rev-card"><div class="rev-inner">
+          <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
+          <p class="rev-q">«Ο κ. Βογιατζής ήταν ιδιαίτερα φιλικός και αναλυτικός. Μου εξήγησε με σαφήνεια τη φύση του προβλήματος και παρουσίασε με λεπτομέρεια τα στάδια της θεραπείας.»</p>
+          <div class="rev-name">Konstantinos</div><div class="rev-date">04 Οκτωβρίου 2025</div>
         </div></div>
         <div class="rev-card"><div class="rev-inner">
           <div class="rev-stars" aria-label="10 στα 10">★★★★★</div>
@@ -1023,9 +1062,10 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
       <button class="rev-btn" id="revNext" aria-label="Επόμενη κριτική"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <div class="rev-dots" id="revDots" role="tablist" aria-label="Επιλογή κριτικής"></div>
     </div>
-    <a class="rev-more" href="https://www.doctoranytime.gr/d/Odontiatros/vogiatzis-nikos#review-section" target="_blank" rel="noopener">Διαβάστε όλες τις αξιολογήσεις
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-    </a>
+    <div class="rev-links">
+      <a class="rev-more" href="https://www.doctoranytime.gr/d/Odontiatros/vogiatzis-nikos#review-section" target="_blank" rel="noopener">Αξιολογήσεις Νίκου Βογιατζή <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a class="rev-more" href="https://www.doctoranytime.gr/d/Orthodontikos/vogiatzis-fotis#review-section" target="_blank" rel="noopener">Αξιολογήσεις Φώτη Βογιατζή <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -1098,6 +1138,7 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
         <p class="contact-lead">Προγραμματίστε το ραντεβού σας ή επικοινωνήστε μαζί μας για οποιαδήποτε ερώτηση. Είμαστε εδώ για να σχεδιάσουμε τη λύση που σας ταιριάζει.</p>
         <div class="contact-direct">
           <a href="tel:+302121055801"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>+30 21 2105 5801</a>
+          <a href="tel:+302104200321"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>+30 210 420 0321</a>
           <a href="tel:+306976855781"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>697 68 55781</a>
           <a href="mailto:nikos.vogiatzis1990@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>nikos.vogiatzis1990@gmail.com</a>
           <a href="tel:+306976089421"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>697 60 89421</a>
@@ -1134,7 +1175,14 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
     <img class="waiting-img reveal" src="https://raw.githubusercontent.com/agelmet/VOGIATZIS/main/waiting-room.jpg" alt="Η αίθουσα αναμονής του ιατρείου" loading="lazy" onerror="this.style.display='none'">
 
     <div class="map-embed reveal">
-      <iframe title="Χάρτης — Οδοντιατρεία Βογιατζή, Πλειάδων 95, Κηφισιά" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%CE%A0%CE%BB%CE%B5%CE%B9%CE%AC%CE%B4%CF%89%CE%BD%2095%2C%20%CE%9A%CE%B7%CF%86%CE%B9%CF%83%CE%B9%CE%AC%2014564&output=embed"></iframe>
+      <div class="map-tabs" role="tablist" aria-label="Επιλέξτε ιατρείο">
+        <button class="map-tab on" role="tab" aria-selected="true" data-map="0">Νέα Κηφισιά<span class="mt-a"> · Πλειάδων 95</span></button>
+        <button class="map-tab" role="tab" aria-selected="false" data-map="1">Πειραιάς<span class="mt-a"> · Αγίας Σοφίας 28</span></button>
+      </div>
+      <div class="map-frames">
+        <iframe class="map-f on" title="Χάρτης — Ιατρείο Νέας Κηφισιάς, Πλειάδων 95" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%CE%A0%CE%BB%CE%B5%CE%B9%CE%AC%CE%B4%CF%89%CE%BD%2095%2C%20%CE%9A%CE%B7%CF%86%CE%B9%CF%83%CE%B9%CE%AC%2014564&output=embed"></iframe>
+        <iframe class="map-f" title="Χάρτης — Ιατρείο Πειραιά, Αγίας Σοφίας 28" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%CE%91%CE%B3%CE%AF%CE%B1%CF%82%20%CE%A3%CE%BF%CF%86%CE%AF%CE%B1%CF%82%2028%2C%20%CE%A0%CE%B5%CE%B9%CF%81%CE%B1%CE%B9%CE%AC%CF%82%2018545&output=embed"></iframe>
+      </div>
     </div>
   </div>
 </section>
@@ -1332,6 +1380,18 @@ footer{background:#111418;color:rgba(255,255,255,.4);position:relative;z-index:1
   document.getElementById('vlbClose').addEventListener('click', close);
   lb.addEventListener('click', e => { if (e.target === lb) close(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
+})();
+</script>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.map-tab')),frames=[].slice.call(document.querySelectorAll('.map-f')),locs=[].slice.call(document.querySelectorAll('.loc-cards .loc'));
+  if(!tabs.length)return;
+  function show(i,scroll){tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i)});
+    frames.forEach(function(f,k){f.classList.toggle('on',k===i)});locs.forEach(function(l,k){l.classList.toggle('on',k===i)});
+    if(scroll){var m=document.querySelector('.map-embed');m&&m.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i)})});
+  locs.forEach(function(l,i){l.addEventListener('click',function(e){if(e.target.closest('a'))return;show(i,true)})});
+  show(0);
 })();
 </script>
 </body>
